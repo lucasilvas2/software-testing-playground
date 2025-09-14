@@ -1,5 +1,6 @@
-package calculadoras;
+package Calculadoras;
 
+import calculadoras.CalculadoraPosFixada;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
@@ -102,7 +103,6 @@ public class CalculadoraTest {
             "1 2 -, -1",
             "1 2 /, 0",
     })
-    @Disabled
     void testeParametrizado(String expressao, int resultadoEsperado){
         CalculadoraPosFixada calculadoraTest = new CalculadoraPosFixada();
         int resultadoCalculado = calculadoraTest.avaliar(expressao);
